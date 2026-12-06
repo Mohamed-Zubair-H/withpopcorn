@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b10"><meta name="description" content="withpopcorn — discover movies and TV shows, explore IMDb ratings, cast and streaming availability.">
+  <title>withpopcorn — Find your next watch</title>
+  <link rel="preconnect" href="https://image.tmdb.org"><link rel="preconnect" href="https://m.media-amazon.com">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="withpopcorn home"><span class="brand-mark">w</span><span>with<span class="brand-accent">popcorn</span></span></a>
+    <nav class="nav"><a class="active" href="#discover">Discover</a><a href="#discover" data-filter="movie">Movies</a><a href="#discover" data-filter="tv_series">TV Shows</a></nav>
+    <form class="search" id="searchForm"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search movies, shows..." autocomplete="off" aria-label="Search movies and TV shows"><button type="submit">Search</button></form>
+  </header>
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-content"><span class="eyebrow">YOUR NEXT FAVORITE STARTS HERE</span><h1>Stories worth<br><span>staying in for.</span></h1><p>Discover movies and series, check IMDb ratings, meet the cast, and find where to stream.</p><a class="hero-button" href="#catalog">Explore titles <span>↗</span></a></div>
+      <div class="hero-art" aria-hidden="true"><div class="poster-stack stack-one"></div><div class="poster-stack stack-two"></div><div class="poster-stack stack-three"></div><div class="hero-orbit"></div></div>
+      <div class="hero-bottom"><span>THE MOVIE & TV GUIDE</span><span>DISCOVER · RATE · STREAM</span></div>
+    </section>
+    <section class="catalog" id="catalog">
+      <div class="section-heading"><div><span class="eyebrow" id="sectionEyebrow">HANDPICKED FOR YOUR NEXT NIGHT IN</span><h2 id="sectionTitle">Popular right now</h2></div><span class="region-pill" id="regionPill">INDIA · IN</span></div>
+      <div class="status" id="status" role="status">Loading titles…</div>
+      <div class="movie-grid" id="movieGrid"></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="/">with<span class="brand-accent">popcorn</span></a><p>Movie and TV information powered by Watchmode and OMDb. Availability and links may change by region.</p><span>© <span id="year"></span> withpopcorn</span></footer>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><button class="modal-close" id="modalClose" aria-label="Close details">×</button><div id="detailContent"></div></section></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
